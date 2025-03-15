@@ -35,7 +35,7 @@ b. 1995 | Based in California ❁ Seoul | <a href="mailto:edronakim@gmail.com" s
 2023 MFA, Painting, College of Fine Arts, Ewha Womans University, Seoul, KR  
 2018 BFA, Painting, College of Fine Arts, Ewha Womans University, Seoul, KR  
 2014 Major in Painting, Seoul Arts High School, Seoul, KR  
-Former lecturer at Yewon School, Seoul, KR  
+Former instructor at Yewon School, Seoul, KR  
 
 #### Solo Exhibitions  
 - 2024 《Magenta to Black》: Two-person exhibition, Nawoo Kim × Flâneur, GBLUE Gallery, Seoul, KR
