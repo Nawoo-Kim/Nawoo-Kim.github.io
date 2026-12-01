@@ -1,0 +1,12 @@
+# Links built from Liquid tags ({{ ... }}) in source .md files.
+# lychee checks the raw source, where these are not rendered yet;
+# Jekyll turns them into valid links on the built site.
+%7B%7B
+
+# Sites that block automated link checkers (429 / 401), not broken links.
+^https?://(www\.)?instagram\.com
+^https?://(www\.)?unsplash\.com
+
+# GitHub file pages in al-folio template docs/example posts;
+# GitHub often answers the checker with 503.
+^https?://github\.com/[^/]+/[^/]+/blob/
