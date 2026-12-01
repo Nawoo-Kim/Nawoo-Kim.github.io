@@ -15,10 +15,10 @@ selected_papers: false
 social: false
 ---
 
-## **Nawoo Kim**
+## **Na Woo Kim**
 b. 1995. | Based in Seoul. |  
 <a href="mailto:edronakim@gmail.com" style="color: black;">edronakim@gmail.com</a> |  
-<a href="https://www.instagram.com/now__kim_" style="color: black;">@now__kim_</a>
+<a href="https://www.instagram.com/now__kim__" style="color: black;">@now__kim_</a>
 
 ---
 
@@ -59,7 +59,7 @@ b. 1995. | Based in Seoul. |
 <div class="cv-container">
   <div class="cv-column">
     ### Solo Exhibitions  
-    - 2024 《Magenta to Black》: Two-person exhibition, Nawoo Kim × Flâneur, The Blue Gallery, Seoul, KR
+    - 2024 《Magenta to Black》: Two-person exhibition, Na Woo Kim × Flâneur, GBLUE Gallery, Seoul, KR
     - 2023 《The Moment in Full Bloom》, WWW SPACE, Seoul, KR
   </div>
   
@@ -76,7 +76,7 @@ b. 1995. | Based in Seoul. |
 <div class="cv-container">
   <div class="cv-column">
     ### Group Exhibitions
-    - 2024 《Happy Birthday 2》, The Blue Gallery, Seoul, KR  
+    - 2024 《Happy Birthday 2》, GBLUE Gallery, Seoul, KR  
     - 2024 《Vanilla Sky, Eternal Moments》: Three-person exhibition, K-Auction, Seoul, KR  
     - 2024 《Hong Sukye Art Support Project》: Yewon Mien Video Exhibition, Kangbuk Samsung Hospital, Seoul, KR  
     - 2022 《What Rises Above》, Ewha Womans University Seoul Hospital SPACE B-TWO, Seoul, KR  
