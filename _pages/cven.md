@@ -1,8 +1,8 @@
 ---
 layout: about
-title: CV
-permalink: /cv/
-nav: true
+title: CVen
+permalink: /cven/
+nav: false
 # subtitle: <a href='#'>예원</a>. Address. now__kim_. Moto. Etc.
 
 profile:
