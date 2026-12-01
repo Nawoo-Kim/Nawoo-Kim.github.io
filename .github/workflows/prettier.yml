@@ -1,14 +1,10 @@
 name: Prettier code formatter
 
+# Runs only when started manually from the Actions tab.
+# (Automatic runs on push/PR were turned off: this is a code-style check
+# from the al-folio template and does not affect the site build.)
 on:
-  pull_request:
-    branches:
-      - master
-      - main
-  push:
-    branches:
-      - master
-      - main
+  workflow_dispatch:
 
 jobs:
   check:
