@@ -32,8 +32,8 @@ social: false # includes social icons at the bottom of the page
 ## **Nawoo Kim**
 b. 1995 | Based in California ❁ Seoul | <a href="mailto:edronakim@gmail.com" style="color: black;">edronakim@gmail.com</a> | <a href="https://www.instagram.com/now__kim_" style="color: black;">@now__kim_</a>
 
-2023 MFA, Painting, College of Fine Arts, Ewha Womans University, Seoul, KR  
-2018 BFA, Painting, College of Fine Arts, Ewha Womans University, Seoul, KR  
+2023 MFA, Painting, Division of Fine Arts, Ewha Womans University, Seoul, KR  
+2018 BFA, Painting, Division of Fine Arts, Ewha Womans University, Seoul, KR  
 2014 Major in Painting, Seoul Arts High School, Seoul, KR  
 Former instructor at Yewon School, Seoul, KR  
 

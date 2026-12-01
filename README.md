@@ -1,4 +1,4 @@
-# Nawoo Kim
+# Na Woo Kim
 
 [nawoo.art](https://nawoo.art)
 
