@@ -30,7 +30,7 @@ social: false # includes social icons at the bottom of the page
 <!-- --- -->
 
 ## **Na Woo** Kim
-b. 1995. | Based in Seoul. | <a href="mailto:edronakim@gmail.com" style="color: black;">edronakim@gmail.com</a> | <a href="https://www.instagram.com/now__kim__" style="color: black;">@now__kim_</a>
+b. 1995. | Based in Seoul. | <a href="mailto:edronakim@gmail.com" style="color: black;">edronakim@gmail.com</a> | <a href="https://www.instagram.com/now__kim__" style="color: black;">@now__kim__</a>
 
 - 2023 이화여자대학교 조형예술학부 서양화전공 일반대학원 석사 졸업
 - 2018 이화여자대학교 조형예술학부 서양화전공 졸업

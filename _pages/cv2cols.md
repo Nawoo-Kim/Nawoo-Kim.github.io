@@ -18,7 +18,7 @@ social: false
 ## **Na Woo Kim**
 b. 1995. | Based in Seoul. |  
 <a href="mailto:edronakim@gmail.com" style="color: black;">edronakim@gmail.com</a> |  
-<a href="https://www.instagram.com/now__kim__" style="color: black;">@now__kim_</a>
+<a href="https://www.instagram.com/now__kim__" style="color: black;">@now__kim__</a>
 
 ---
 
